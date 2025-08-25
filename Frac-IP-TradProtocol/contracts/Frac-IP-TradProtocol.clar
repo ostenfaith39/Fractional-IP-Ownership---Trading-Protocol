@@ -229,7 +229,6 @@
     
     (var-set next-listing-id (+ listing-id u1))
     (ok listing-id)))
-
 ;; Buy fractions from a listing
 (define-public (buy-fractions (listing-id uint) (amount uint))
   (match (map-get? listings { listing-id: listing-id })
