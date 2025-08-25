@@ -54,7 +54,6 @@
     active: bool
   }
 )
-
 ;; Revenue distribution records
 (define-map revenue-distributions
   { ip-id: uint, distribution-id: uint }
