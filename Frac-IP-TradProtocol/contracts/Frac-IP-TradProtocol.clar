@@ -353,7 +353,6 @@
     
     (var-set next-proposal-id (+ proposal-id u1))
     (ok proposal-id)))
-
 ;; Vote on proposal
 (define-public (vote-on-proposal (proposal-id uint) (vote-for bool))
   (match (map-get? proposals { proposal-id: proposal-id })
