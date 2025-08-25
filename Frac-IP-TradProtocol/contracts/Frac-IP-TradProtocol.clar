@@ -152,7 +152,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new IP asset and fractionalize it
 (define-public (create-ip-asset 
   (title (string-ascii 100))
