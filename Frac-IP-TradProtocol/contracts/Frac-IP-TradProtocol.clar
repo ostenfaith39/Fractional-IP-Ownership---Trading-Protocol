@@ -64,7 +64,6 @@
     distributed: bool
   }
 )
-
 ;; User claimed revenue tracking
 (define-map revenue-claims
   { ip-id: uint, distribution-id: uint, claimer: principal }
