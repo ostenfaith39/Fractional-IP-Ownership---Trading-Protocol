@@ -301,7 +301,6 @@
         (var-set next-distribution-id (+ distribution-id u1))
         (ok distribution-id)))
     ERR_IP_NOT_FOUND))
-
 ;; Claim distributed revenue
 (define-public (claim-revenue (ip-id uint) (distribution-id uint))
   (match (map-get? revenue-distributions { ip-id: ip-id, distribution-id: distribution-id })
