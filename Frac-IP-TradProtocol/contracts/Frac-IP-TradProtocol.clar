@@ -324,7 +324,6 @@
       
       (ok claim-amount))
     ERR_IP_NOT_FOUND))
-
 ;; Create governance proposal
 (define-public (create-proposal 
   (ip-id uint)
