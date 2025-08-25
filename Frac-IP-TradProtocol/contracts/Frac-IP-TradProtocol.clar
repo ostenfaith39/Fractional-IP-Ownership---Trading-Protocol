@@ -84,7 +84,6 @@
     executed: bool
   }
 )
-
 ;; User votes on proposals
 (define-map votes
   { proposal-id: uint, voter: principal }
