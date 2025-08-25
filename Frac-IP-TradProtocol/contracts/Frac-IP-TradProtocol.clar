@@ -263,7 +263,6 @@
       
       (ok true))
     ERR_LISTING_NOT_FOUND))
-
 ;; Cancel a listing
 (define-public (cancel-listing (listing-id uint))
   (match (map-get? listings { listing-id: listing-id })
