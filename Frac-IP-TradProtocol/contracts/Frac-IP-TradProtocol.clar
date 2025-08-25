@@ -185,7 +185,6 @@
     (var-set next-ip-id (+ ip-id u1))
     
     (ok ip-id)))
-
 ;; Transfer fractional ownership
 (define-public (transfer-fractions (ip-id uint) (amount uint) (recipient principal))
   (let ((sender-balance (get-fractional-balance ip-id tx-sender)))
